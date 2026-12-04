@@ -3,7 +3,6 @@
 An unofficial English fan translation of みなとカーニバルFD by Minato Carnival.
 https://vndb.org/v21122
 
-**[Download the latest English patch][https://github.com/makkaperu-pro/Minato-Carnival-FD-English-patch/releases/latest]**
 
 ## Features
 
