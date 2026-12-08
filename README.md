@@ -4,7 +4,7 @@ An unofficial English fan translation of みなとカーニバルFD by Minato Ca
 
 https://vndb.org/v21122
 
-**Latest version: v1.2**
+**Latest version: v1.2.1**
 
 [Download the latest release](https://github.com/makkaperu-prog/Minato-Carnival-FD-English-patch/releases/latest)
 
